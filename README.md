@@ -1,16 +1,47 @@
-# React + Vite
+# 🐍 Python Mastery Course
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive, self-paced Python learning dashboard that takes you from complete beginner to expert level — built with React.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [python-mastery-hazel.vercel.app](https://python-mastery-hazel.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## What's Inside
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+18 topics across 4 progressive levels:
 
-## Expanding the ESLint configuration
+| Level | Topics Covered |
+|-------|----------------|
+| 🌱 Beginner | Hello World, Variables, Operators, If/Else, Loops |
+| 🌿 Intermediate | Lists & Tuples, Dictionaries, Functions, Strings, File I/O |
+| 🌳 Advanced | OOP, Error Handling, Comprehensions, Decorators & Generators |
+| 🚀 Expert | Async Programming, Context Managers, Metaclasses, Design Patterns |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Each topic includes:
+- 📘 **Theory** — clear concept explanation
+- 💻 **Code** — syntax-highlighted example with expected output
+- 🧩 **Quiz** — test yourself and earn XP
+
+---
+
+## Tech Stack
+
+- React + Vite
+- Deployed on Vercel (auto-deploys on every push via CI/CD)
+
+---
+
+## Run Locally
+
+```bash
+git clone https://github.com/AradhyaShrivastava25/Python-Mastery.git
+cd Python-Mastery
+npm install
+npm run dev
+```
+
+Opens at `localhost:5173`
+
+---
+
+Built as a personal learning project. Feel free to fork and use it.
